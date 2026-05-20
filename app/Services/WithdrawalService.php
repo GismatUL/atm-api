@@ -128,10 +128,6 @@ class WithdrawalService
             }
         }
 
-        if ($remaining !== 0) {
-            return [];
-        }
-
         return $result;
     }
 
